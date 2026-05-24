@@ -1,0 +1,12 @@
+.venv/
+checkpoints/
+runs/
+logs/
+*.tfevents*
+*.npz
+videos/
+.env
+__pycache__/
+*.pyc
+instructions/onboarding_scratch.json
+results/onboarding_*.json
